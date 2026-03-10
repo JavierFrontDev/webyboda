@@ -1,0 +1,354 @@
+Dec 18 10:09:09 10.71.56.0 a2830095 Connection from 10.71.56.0 port 41140 on 82.165.90.190 port 22 rdomain ""
+Dec 18 10:09:10 10.71.56.0 a2830095 Accepted password for a2830095 from 10.71.56.0 port 41140 ssh2
+Dec 18 10:09:10 10.71.56.0 a2830095 Starting session: subsystem 'sftp' for a2830095 from 10.71.56.0 port 41140 id 0
+Dec 18 10:09:10 10.71.56.0 a2830095 session opened for local user a2830095 from [10.71.56.0]
+Dec 18 10:09:27 10.71.56.0 a2830095 Connection from 10.71.56.0 port 57956 on 82.165.90.190 port 22 rdomain ""
+Dec 18 10:09:27 10.71.56.0 a2830095 Accepted password for a2830095 from 10.71.56.0 port 57956 ssh2
+Dec 18 10:09:27 10.71.56.0 a2830095 Connection from 10.71.56.0 port 57966 on 82.165.90.190 port 22 rdomain ""
+Dec 18 10:09:27 10.71.56.0 a2830095 Accepted password for a2830095 from 10.71.56.0 port 57966 ssh2
+Dec 18 10:09:27 10.71.56.0 a2830095 Starting session: subsystem 'sftp' for a2830095 from 10.71.56.0 port 57956 id 0
+Dec 18 10:09:27 10.71.56.0 a2830095 session opened for local user a2830095 from [10.71.56.0]
+Dec 18 10:09:27 10.71.56.0 a2830095 Starting session: subsystem 'sftp' for a2830095 from 10.71.56.0 port 57966 id 0
+Dec 18 10:09:27 10.71.56.0 a2830095 session opened for local user a2830095 from [10.71.56.0]
+Dec 18 10:09:29 10.71.56.0 a2830095 open "/confirm.html" flags READ mode 0666
+Dec 18 10:09:29 10.71.56.0 a2830095 open "/dresscode.html" flags READ mode 0666
+Dec 18 10:09:30 10.71.56.0 a2830095 close "/confirm.html" bytes read 11145 written 0
+Dec 18 10:09:30 10.71.56.0 a2830095 [10.71.56.0|get|1|11145|0|0|0|2f636f6e6669726d2e68746d6c|]
+Dec 18 10:09:30 10.71.56.0 a2830095 close "/dresscode.html" bytes read 11025 written 0
+Dec 18 10:09:30 10.71.56.0 a2830095 [10.71.56.0|get|1|11025|0|0|0|2f6472657373636f64652e68746d6c|]
+Dec 18 10:09:30 10.71.56.0 a2830095 session closed for local user a2830095 from [10.71.56.0]
+Dec 18 10:09:30 10.71.56.0 a2830095 Connection closed by 10.71.56.0 port 57966
+Dec 18 10:09:30 10.71.56.0 a2830095 open "/index.html" flags READ mode 0666
+Dec 18 10:09:30 10.71.56.0 a2830095 close "/index.html" bytes read 23370 written 0
+Dec 18 10:09:30 10.71.56.0 a2830095 [10.71.56.0|get|0|23370|0|0|0|2f696e6465782e68746d6c|]
+Dec 18 10:09:30 10.71.56.0 a2830095 Connection closed by 10.71.56.0 port 57956
+Dec 18 10:09:30 10.71.56.0 a2830095 session closed for local user a2830095 from [10.71.56.0]
+Dec 18 10:09:30 10.71.56.0 a2830095 Connection from 10.71.56.0 port 36552 on 82.165.90.190 port 22 rdomain ""
+Dec 18 10:09:30 10.71.56.0 a2830095 Accepted password for a2830095 from 10.71.56.0 port 36552 ssh2
+Dec 18 10:09:30 10.71.56.0 a2830095 Connection from 10.71.56.0 port 45078 on 82.165.90.190 port 22 rdomain ""
+Dec 18 10:09:30 10.71.56.0 a2830095 Accepted password for a2830095 from 10.71.56.0 port 45078 ssh2
+Dec 18 10:09:30 10.71.56.0 a2830095 Starting session: subsystem 'sftp' for a2830095 from 10.71.56.0 port 36552 id 0
+Dec 18 10:09:30 10.71.56.0 a2830095 session opened for local user a2830095 from [10.71.56.0]
+Dec 18 10:09:31 10.71.56.0 a2830095 Starting session: subsystem 'sftp' for a2830095 from 10.71.56.0 port 45078 id 0
+Dec 18 10:09:31 10.71.56.0 a2830095 session opened for local user a2830095 from [10.71.56.0]
+Dec 18 10:09:31 10.71.56.0 a2830095 open "/.vscode/settings.json" flags READ mode 0666
+Dec 18 10:09:31 10.71.56.0 a2830095 close "/.vscode/settings.json" bytes read 42 written 0
+Dec 18 10:09:31 10.71.56.0 a2830095 [10.71.56.0|get|0|42|0|0|0|2f2e7673636f64652f73657474696e67732e6a736f6e|]
+Dec 18 10:09:31 10.71.56.0 a2830095 open "/css/styles.css" flags READ mode 0666
+Dec 18 10:09:31 10.71.56.0 a2830095 close "/css/styles.css" bytes read 36167 written 0
+Dec 18 10:09:31 10.71.56.0 a2830095 [10.71.56.0|get|0|36167|0|0|0|2f6373732f7374796c65732e637373|]
+Dec 18 10:09:31 10.71.56.0 a2830095 open "/fonts/PTSerif-Regular.ttf" flags READ mode 0666
+Dec 18 10:09:31 10.71.56.0 a2830095 open "/fonts/Playfair.ttf" flags READ mode 0666
+Dec 18 10:09:32 10.71.56.0 a2830095 close "/fonts/PTSerif-Regular.ttf" bytes read 215516 written 0
+Dec 18 10:09:32 10.71.56.0 a2830095 [10.71.56.0|get|1|215516|0|0|0|2f666f6e74732f505453657269662d526567756c61722e747466|]
+Dec 18 10:09:32 10.71.56.0 a2830095 close "/fonts/Playfair.ttf" bytes read 301576 written 0
+Dec 18 10:09:32 10.71.56.0 a2830095 [10.71.56.0|get|1|301576|0|0|0|2f666f6e74732f506c6179666169722e747466|]
+Dec 18 10:09:32 10.71.56.0 a2830095 open "/fonts/Montserrat-Regular.ttf" flags READ mode 0666
+Dec 18 10:09:32 10.71.56.0 a2830095 open "/fonts/Montserrat-Light.ttf" flags READ mode 0666
+Dec 18 10:09:32 10.71.56.0 a2830095 close "/fonts/Montserrat-Regular.ttf" bytes read 330948 written 0
+Dec 18 10:09:32 10.71.56.0 a2830095 [10.71.56.0|get|0|330948|0|0|0|2f666f6e74732f4d6f6e747365727261742d526567756c61722e747466|]
+Dec 18 10:09:32 10.71.56.0 a2830095 close "/fonts/Montserrat-Light.ttf" bytes read 330888 written 0
+Dec 18 10:09:32 10.71.56.0 a2830095 [10.71.56.0|get|0|330888|0|0|0|2f666f6e74732f4d6f6e747365727261742d4c696768742e747466|]
+Dec 18 10:09:32 10.71.56.0 a2830095 open "/fonts/Lora.ttf" flags READ mode 0666
+Dec 18 10:09:32 10.71.56.0 a2830095 open "/fonts/CormorantInfant-Light.ttf" flags READ mode 0666
+Dec 18 10:09:32 10.71.56.0 a2830095 close "/fonts/Lora.ttf" bytes read 210884 written 0
+Dec 18 10:09:32 10.71.56.0 a2830095 [10.71.56.0|get|0|210884|0|0|0|2f666f6e74732f4c6f72612e747466|]
+Dec 18 10:09:32 10.71.56.0 a2830095 close "/fonts/CormorantInfant-Light.ttf" bytes read 603096 written 0
+Dec 18 10:09:32 10.71.56.0 a2830095 [10.71.56.0|get|0|603096|0|0|0|2f666f6e74732f436f726d6f72616e74496e66616e742d4c696768742e747466|]
+Dec 18 10:09:32 10.71.56.0 a2830095 open "/img/card_confirmation.pdf" flags READ mode 0666
+Dec 18 10:09:33 10.71.56.0 a2830095 open "/img/account_confirmation[1].pdf" flags READ mode 0666
+Dec 18 10:09:33 10.71.56.0 a2830095 close "/img/card_confirmation.pdf" bytes read 39338 written 0
+Dec 18 10:09:33 10.71.56.0 a2830095 [10.71.56.0|get|1|39338|0|0|0|2f696d672f636172645f636f6e6669726d6174696f6e2e706466|]
+Dec 18 10:09:33 10.71.56.0 a2830095 close "/img/account_confirmation[1].pdf" bytes read 36877 written 0
+Dec 18 10:09:33 10.71.56.0 a2830095 [10.71.56.0|get|0|36877|0|0|0|2f696d672f6163636f756e745f636f6e6669726d6174696f6e5b315d2e706466|]
+Dec 18 10:09:33 10.71.56.0 a2830095 open "/img/dressMujer3.jpg" flags READ mode 0666
+Dec 18 10:09:33 10.71.56.0 a2830095 close "/img/dressMujer3.jpg" bytes read 71430 written 0
+Dec 18 10:09:33 10.71.56.0 a2830095 [10.71.56.0|get|0|71430|0|0|0|2f696d672f64726573734d756a6572332e6a7067|]
+Dec 18 10:09:33 10.71.56.0 a2830095 open "/img/dressMujer2.jpg" flags READ mode 0666
+Dec 18 10:09:33 10.71.56.0 a2830095 open "/img/dressMujer1.jpg" flags READ mode 0666
+Dec 18 10:09:33 10.71.56.0 a2830095 close "/img/dressMujer2.jpg" bytes read 78349 written 0
+Dec 18 10:09:33 10.71.56.0 a2830095 [10.71.56.0|get|0|78349|0|0|0|2f696d672f64726573734d756a6572322e6a7067|]
+Dec 18 10:09:33 10.71.56.0 a2830095 close "/img/dressMujer1.jpg" bytes read 206531 written 0
+Dec 18 10:09:33 10.71.56.0 a2830095 [10.71.56.0|get|0|206531|0|0|0|2f696d672f64726573734d756a6572312e6a7067|]
+Dec 18 10:09:33 10.71.56.0 a2830095 open "/img/dressHombre5.jpg" flags READ mode 0666
+Dec 18 10:09:33 10.71.56.0 a2830095 open "/img/dressHombre4.jpg" flags READ mode 0666
+Dec 18 10:09:33 10.71.56.0 a2830095 close "/img/dressHombre5.jpg" bytes read 97240 written 0
+Dec 18 10:09:33 10.71.56.0 a2830095 [10.71.56.0|get|0|97240|0|0|0|2f696d672f6472657373486f6d627265352e6a7067|]
+Dec 18 10:09:33 10.71.56.0 a2830095 close "/img/dressHombre4.jpg" bytes read 174628 written 0
+Dec 18 10:09:33 10.71.56.0 a2830095 [10.71.56.0|get|0|174628|0|0|0|2f696d672f6472657373486f6d627265342e6a7067|]
+Dec 18 10:09:33 10.71.56.0 a2830095 open "/img/dressHombre3.jpg" flags READ mode 0666
+Dec 18 10:09:33 10.71.56.0 a2830095 open "/img/dressHombre2.jpg" flags READ mode 0666
+Dec 18 10:09:34 10.71.56.0 a2830095 sent status No such file
+Dec 18 10:09:34 10.71.56.0 a2830095 close "/img/dressHombre2.jpg" bytes read 180900 written 0
+Dec 18 10:09:34 10.71.56.0 a2830095 [10.71.56.0|get|1|180900|0|0|0|2f696d672f6472657373486f6d627265322e6a7067|]
+Dec 18 10:09:34 10.71.56.0 a2830095 close "/img/dressHombre3.jpg" bytes read 764709 written 0
+Dec 18 10:09:34 10.71.56.0 a2830095 [10.71.56.0|get|1|764709|0|0|0|2f696d672f6472657373486f6d627265332e6a7067|]
+Dec 18 10:09:34 10.71.56.0 a2830095 open "/img/dressHombre1.jpg" flags READ mode 0666
+Dec 18 10:09:34 10.71.56.0 a2830095 open "/img/img-pedida-de-mano.jpg" flags READ mode 0666
+Dec 18 10:09:34 10.71.56.0 a2830095 close "/img/dressHombre1.jpg" bytes read 156038 written 0
+Dec 18 10:09:34 10.71.56.0 a2830095 [10.71.56.0|get|0|156038|0|0|0|2f696d672f6472657373486f6d627265312e6a7067|]
+Dec 18 10:09:34 10.71.56.0 a2830095 close "/img/img-pedida-de-mano.jpg" bytes read 176597 written 0
+Dec 18 10:09:34 10.71.56.0 a2830095 [10.71.56.0|get|0|176597|0|0|0|2f696d672f696d672d7065646964612d64652d6d616e6f2e6a7067|]
+Dec 18 10:09:34 10.71.56.0 a2830095 open "/img/img-mantenimiento.png" flags READ mode 0666
+Dec 18 10:09:34 10.71.56.0 a2830095 open "/img/img-londres.jpg" flags READ mode 0666
+Dec 18 10:09:34 10.71.56.0 a2830095 close "/img/img-mantenimiento.png" bytes read 94000 written 0
+Dec 18 10:09:34 10.71.56.0 a2830095 [10.71.56.0|get|0|94000|0|0|0|2f696d672f696d672d6d616e74656e696d69656e746f2e706e67|]
+Dec 18 10:09:34 10.71.56.0 a2830095 close "/img/img-londres.jpg" bytes read 163791 written 0
+Dec 18 10:09:34 10.71.56.0 a2830095 [10.71.56.0|get|0|163791|0|0|0|2f696d672f696d672d6c6f6e647265732e6a7067|]
+Dec 18 10:09:34 10.71.56.0 a2830095 open "/img/img-lanzarote-mirandonos.jpg" flags READ mode 0666
+Dec 18 10:09:34 10.71.56.0 a2830095 open "/img/img-feria-de-sevilla.jpg" flags READ mode 0666
+Dec 18 10:09:34 10.71.56.0 a2830095 close "/img/img-lanzarote-mirandonos.jpg" bytes read 1031117 written 0
+Dec 18 10:09:34 10.71.56.0 a2830095 [10.71.56.0|get|0|1031117|0|0|0|2f696d672f696d672d6c616e7a61726f74652d6d6972616e646f6e6f732e6a7067|]
+Dec 18 10:09:35 10.71.56.0 a2830095 close "/img/img-feria-de-sevilla.jpg" bytes read 1677953 written 0
+Dec 18 10:09:35 10.71.56.0 a2830095 [10.71.56.0|get|1|1677953|0|0|0|2f696d672f696d672d66657269612d64652d736576696c6c612e6a7067|]
+Dec 18 10:09:35 10.71.56.0 a2830095 open "/img/hacienda_club_de_golf_3.jpeg" flags READ mode 0666
+Dec 18 10:09:35 10.71.56.0 a2830095 close "/img/hacienda_club_de_golf_3.jpeg" bytes read 318214 written 0
+Dec 18 10:09:35 10.71.56.0 a2830095 [10.71.56.0|get|0|318214|0|0|0|2f696d672f68616369656e64615f636c75625f64655f676f6c665f332e6a706567|]
+Dec 18 10:09:35 10.71.56.0 a2830095 open "/img/hacienda_club_de_golf_2.jpeg" flags READ mode 0666
+Dec 18 10:09:35 10.71.56.0 a2830095 open "/img/hacienda_club_de_golf.jpeg" flags READ mode 0666
+Dec 18 10:09:35 10.71.56.0 a2830095 close "/img/hacienda_club_de_golf_2.jpeg" bytes read 94615 written 0
+Dec 18 10:09:35 10.71.56.0 a2830095 [10.71.56.0|get|0|94615|0|0|0|2f696d672f68616369656e64615f636c75625f64655f676f6c665f322e6a706567|]
+Dec 18 10:09:35 10.71.56.0 a2830095 close "/img/hacienda_club_de_golf.jpeg" bytes read 93974 written 0
+Dec 18 10:09:35 10.71.56.0 a2830095 [10.71.56.0|get|0|93974|0|0|0|2f696d672f68616369656e64615f636c75625f64655f676f6c662e6a706567|]
+Dec 18 10:09:35 10.71.56.0 a2830095 open "/img/foto-lanzarote-selfie.jpg" flags READ mode 0666
+Dec 18 10:09:35 10.71.56.0 a2830095 open "/img/foto-campo-futbol.jpeg" flags READ mode 0666
+Dec 18 10:09:35 10.71.56.0 a2830095 close "/img/foto-lanzarote-selfie.jpg" bytes read 1462157 written 0
+Dec 18 10:09:35 10.71.56.0 a2830095 [10.71.56.0|get|0|1462157|0|0|0|2f696d672f666f746f2d6c616e7a61726f74652d73656c6669652e6a7067|]
+Dec 18 10:09:35 10.71.56.0 a2830095 close "/img/foto-campo-futbol.jpeg" bytes read 2980998 written 0
+Dec 18 10:09:35 10.71.56.0 a2830095 [10.71.56.0|get|0|2980998|0|0|0|2f696d672f666f746f2d63616d706f2d667574626f6c2e6a706567|]
+Dec 18 10:09:35 10.71.56.0 a2830095 open "/img/foto-caleta.jpeg" flags READ mode 0666
+Dec 18 10:09:36 10.71.56.0 a2830095 open "/img/cristo_virgen.jpg" flags READ mode 0666
+Dec 18 10:09:36 10.71.56.0 a2830095 close "/img/cristo_virgen.jpg" bytes read 560798 written 0
+Dec 18 10:09:36 10.71.56.0 a2830095 [10.71.56.0|get|0|560798|0|0|0|2f696d672f63726973746f5f76697267656e2e6a7067|]
+Dec 18 10:09:36 10.71.56.0 a2830095 close "/img/foto-caleta.jpeg" bytes read 2676266 written 0
+Dec 18 10:09:36 10.71.56.0 a2830095 [10.71.56.0|get|1|2676266|0|0|0|2f696d672f666f746f2d63616c6574612e6a706567|]
+Dec 18 10:09:36 10.71.56.0 a2830095 open "/img/banner-nuestra-historia.jpeg" flags READ mode 0666
+Dec 18 10:09:36 10.71.56.0 a2830095 open "/img/capilla-los-marineros.jpeg" flags READ mode 0666
+Dec 18 10:09:36 10.71.56.0 a2830095 close "/img/banner-nuestra-historia.jpeg" bytes read 1357747 written 0
+Dec 18 10:09:36 10.71.56.0 a2830095 [10.71.56.0|get|0|1357747|0|0|0|2f696d672f62616e6e65722d6e7565737472612d686973746f7269612e6a706567|]
+Dec 18 10:09:36 10.71.56.0 a2830095 close "/img/capilla-los-marineros.jpeg" bytes read 122867 written 0
+Dec 18 10:09:36 10.71.56.0 a2830095 [10.71.56.0|get|0|122867|0|0|0|2f696d672f636170696c6c612d6c6f732d6d6172696e65726f732e6a706567|]
+Dec 18 10:09:36 10.71.56.0 a2830095 open "/img/icons/icon-message.png" flags READ mode 0666
+Dec 18 10:09:36 10.71.56.0 a2830095 open "/img/icons/twitter-alt-circle (1).png" flags READ mode 0666
+Dec 18 10:09:36 10.71.56.0 a2830095 close "/img/icons/icon-message.png" bytes read 681 written 0
+Dec 18 10:09:36 10.71.56.0 a2830095 [10.71.56.0|get|0|681|0|0|0|2f696d672f69636f6e732f69636f6e2d6d6573736167652e706e67|]
+Dec 18 10:09:36 10.71.56.0 a2830095 close "/img/icons/twitter-alt-circle (1).png" bytes read 660 written 0
+Dec 18 10:09:36 10.71.56.0 a2830095 [10.71.56.0|get|0|660|0|0|0|2f696d672f69636f6e732f747769747465722d616c742d636972636c65202831292e706e67|]
+Dec 18 10:09:37 10.71.56.0 a2830095 open "/img/icons/linkedin.png" flags READ mode 0666
+Dec 18 10:09:37 10.71.56.0 a2830095 open "/img/icons/instagram.png" flags READ mode 0666
+Dec 18 10:09:37 10.71.56.0 a2830095 close "/img/icons/linkedin.png" bytes read 471 written 0
+Dec 18 10:09:37 10.71.56.0 a2830095 [10.71.56.0|get|0|471|0|0|0|2f696d672f69636f6e732f6c696e6b6564696e2e706e67|]
+Dec 18 10:09:37 10.71.56.0 a2830095 close "/img/icons/instagram.png" bytes read 684 written 0
+Dec 18 10:09:37 10.71.56.0 a2830095 [10.71.56.0|get|0|684|0|0|0|2f696d672f69636f6e732f696e7374616772616d2e706e67|]
+Dec 18 10:09:37 10.71.56.0 a2830095 open "/img/icons/icon-warning.svg" flags READ mode 0666
+Dec 18 10:09:37 10.71.56.0 a2830095 close "/img/icons/icon-warning.svg" bytes read 423 written 0
+Dec 18 10:09:37 10.71.56.0 a2830095 [10.71.56.0|get|0|423|0|0|0|2f696d672f69636f6e732f69636f6e2d7761726e696e672e737667|]
+Dec 18 10:09:37 10.71.56.0 a2830095 open "/img/icons/icon-title-1.svg" flags READ mode 0666
+Dec 18 10:09:37 10.71.56.0 a2830095 open "/img/icons/icon-tenedor.svg" flags READ mode 0666
+Dec 18 10:09:37 10.71.56.0 a2830095 close "/img/icons/icon-title-1.svg" bytes read 343 written 0
+Dec 18 10:09:37 10.71.56.0 a2830095 [10.71.56.0|get|0|343|0|0|0|2f696d672f69636f6e732f69636f6e2d7469746c652d312e737667|]
+Dec 18 10:09:37 10.71.56.0 a2830095 close "/img/icons/icon-tenedor.svg" bytes read 428 written 0
+Dec 18 10:09:37 10.71.56.0 a2830095 [10.71.56.0|get|0|428|0|0|0|2f696d672f69636f6e732f69636f6e2d74656e65646f722e737667|]
+Dec 18 10:09:37 10.71.56.0 a2830095 open "/img/icons/icon-reloj.svg" flags READ mode 0666
+Dec 18 10:09:37 10.71.56.0 a2830095 open "/img/icons/icon-location.svg" flags READ mode 0666
+Dec 18 10:09:37 10.71.56.0 a2830095 close "/img/icons/icon-reloj.svg" bytes read 417 written 0
+Dec 18 10:09:37 10.71.56.0 a2830095 [10.71.56.0|get|0|417|0|0|0|2f696d672f69636f6e732f69636f6e2d72656c6f6a2e737667|]
+Dec 18 10:09:37 10.71.56.0 a2830095 close "/img/icons/icon-location.svg" bytes read 454 written 0
+Dec 18 10:09:37 10.71.56.0 a2830095 [10.71.56.0|get|0|454|0|0|0|2f696d672f69636f6e732f69636f6e2d6c6f636174696f6e2e737667|]
+Dec 18 10:09:38 10.71.56.0 a2830095 open "/img/icons/icon-iglesia.svg" flags READ mode 0666
+Dec 18 10:09:38 10.71.56.0 a2830095 open "/img/icons/icon-camiseta.svg" flags READ mode 0666
+Dec 18 10:09:38 10.71.56.0 a2830095 close "/img/icons/icon-camiseta.svg" bytes read 404 written 0
+Dec 18 10:09:38 10.71.56.0 a2830095 [10.71.56.0|get|0|404|0|0|0|2f696d672f69636f6e732f69636f6e2d63616d69736574612e737667|]
+Dec 18 10:09:38 10.71.56.0 a2830095 close "/img/icons/icon-iglesia.svg" bytes read 454 written 0
+Dec 18 10:09:38 10.71.56.0 a2830095 [10.71.56.0|get|0|454|0|0|0|2f696d672f69636f6e732f69636f6e2d69676c657369612e737667|]
+Dec 18 10:09:38 10.71.56.0 a2830095 open "/img/icons/anillos-boda.png" flags READ mode 0666
+Dec 18 10:09:38 10.71.56.0 a2830095 open "/img/icons/favicon.png" flags READ mode 0666
+Dec 18 10:09:38 10.71.56.0 a2830095 close "/img/icons/anillos-boda.png" bytes read 949 written 0
+Dec 18 10:09:38 10.71.56.0 a2830095 [10.71.56.0|get|0|949|0|0|0|2f696d672f69636f6e732f616e696c6c6f732d626f64612e706e67|]
+Dec 18 10:09:38 10.71.56.0 a2830095 close "/img/icons/favicon.png" bytes read 530 written 0
+Dec 18 10:09:38 10.71.56.0 a2830095 [10.71.56.0|get|0|530|0|0|0|2f696d672f69636f6e732f66617669636f6e2e706e67|]
+Dec 18 10:09:38 10.71.56.0 a2830095 open "/javierfront.es/index.html" flags READ mode 0666
+Dec 18 10:09:38 10.71.56.0 a2830095 open "/javierfront.es/.vscode/settings.json" flags READ mode 0666
+Dec 18 10:09:38 10.71.56.0 a2830095 close "/javierfront.es/index.html" bytes read 26482 written 0
+Dec 18 10:09:38 10.71.56.0 a2830095 [10.71.56.0|get|0|26482|0|0|0|2f6a617669657266726f6e742e65732f696e6465782e68746d6c|]
+Dec 18 10:09:38 10.71.56.0 a2830095 close "/javierfront.es/.vscode/settings.json" bytes read 42 written 0
+Dec 18 10:09:38 10.71.56.0 a2830095 [10.71.56.0|get|0|42|0|0|0|2f6a617669657266726f6e742e65732f2e7673636f64652f73657474696e67732e6a736f6e|]
+Dec 18 10:09:39 10.71.56.0 a2830095 open "/javierfront.es/css/styles.css" flags READ mode 0666
+Dec 18 10:09:39 10.71.56.0 a2830095 close "/javierfront.es/css/styles.css" bytes read 13282 written 0
+Dec 18 10:09:39 10.71.56.0 a2830095 [10.71.56.0|get|0|13282|0|0|0|2f6a617669657266726f6e742e65732f6373732f7374796c65732e637373|]
+Dec 18 10:09:39 10.71.56.0 a2830095 open "/javierfront.es/fonts/rustic.ttf" flags READ mode 0666
+Dec 18 10:09:39 10.71.56.0 a2830095 close "/javierfront.es/fonts/rustic.ttf" bytes read 268652 written 0
+Dec 18 10:09:39 10.71.56.0 a2830095 [10.71.56.0|get|0|268652|0|0|0|2f6a617669657266726f6e742e65732f666f6e74732f7275737469632e747466|]
+Dec 18 10:09:39 10.71.56.0 a2830095 open "/javierfront.es/fonts/Montserrat-Regular.ttf" flags READ mode 0666
+Dec 18 10:09:39 10.71.56.0 a2830095 open "/javierfront.es/fonts/Montserrat-Light.ttf" flags READ mode 0666
+Dec 18 10:09:39 10.71.56.0 a2830095 close "/javierfront.es/fonts/Montserrat-Regular.ttf" bytes read 330948 written 0
+Dec 18 10:09:39 10.71.56.0 a2830095 [10.71.56.0|get|0|330948|0|0|0|2f6a617669657266726f6e742e65732f666f6e74732f4d6f6e747365727261742d526567756c61722e747466|]
+Dec 18 10:09:39 10.71.56.0 a2830095 close "/javierfront.es/fonts/Montserrat-Light.ttf" bytes read 330888 written 0
+Dec 18 10:09:39 10.71.56.0 a2830095 [10.71.56.0|get|0|330888|0|0|0|2f6a617669657266726f6e742e65732f666f6e74732f4d6f6e747365727261742d4c696768742e747466|]
+Dec 18 10:09:39 10.71.56.0 a2830095 open "/javierfront.es/fonts/MonaSans.ttf" flags READ mode 0666
+Dec 18 10:09:39 10.71.56.0 a2830095 open "/javierfront.es/fonts/Manrope.ttf" flags READ mode 0666
+Dec 18 10:09:39 10.71.56.0 a2830095 close "/javierfront.es/fonts/MonaSans.ttf" bytes read 101136 written 0
+Dec 18 10:09:39 10.71.56.0 a2830095 [10.71.56.0|get|0|101136|0|0|0|2f6a617669657266726f6e742e65732f666f6e74732f4d6f6e6153616e732e747466|]
+Dec 18 10:09:39 10.71.56.0 a2830095 open "/javierfront.es/fonts/Inter.ttf" flags READ mode 0666
+Dec 18 10:09:39 10.71.56.0 a2830095 close "/javierfront.es/fonts/Manrope.ttf" bytes read 164936 written 0
+Dec 18 10:09:39 10.71.56.0 a2830095 [10.71.56.0|get|0|164936|0|0|0|2f6a617669657266726f6e742e65732f666f6e74732f4d616e726f70652e747466|]
+Dec 18 10:09:40 10.71.56.0 a2830095 close "/javierfront.es/fonts/Inter.ttf" bytes read 874708 written 0
+Dec 18 10:09:40 10.71.56.0 a2830095 [10.71.56.0|get|1|874708|0|0|0|2f6a617669657266726f6e742e65732f666f6e74732f496e7465722e747466|]
+Dec 18 10:09:40 10.71.56.0 a2830095 open "/javierfront.es/fonts/BirthstoneBounce.ttf" flags READ mode 0666
+Dec 18 10:09:40 10.71.56.0 a2830095 open "/javierfront.es/fonts/Inter - copia.ttf" flags READ mode 0666
+Dec 18 10:09:40 10.71.56.0 a2830095 close "/javierfront.es/fonts/BirthstoneBounce.ttf" bytes read 322396 written 0
+Dec 18 10:09:40 10.71.56.0 a2830095 [10.71.56.0|get|0|322396|0|0|0|2f6a617669657266726f6e742e65732f666f6e74732f426972746873746f6e65426f756e63652e747466|]
+Dec 18 10:09:40 10.71.56.0 a2830095 close "/javierfront.es/fonts/Inter - copia.ttf" bytes read 874708 written 0
+Dec 18 10:09:40 10.71.56.0 a2830095 [10.71.56.0|get|0|874708|0|0|0|2f6a617669657266726f6e742e65732f666f6e74732f496e746572202d20636f7069612e747466|]
+Dec 18 10:09:40 10.71.56.0 a2830095 open "/javierfront.es/img/project-sportyfantv.jpg" flags READ mode 0666
+Dec 18 10:09:40 10.71.56.0 a2830095 open "/javierfront.es/img/project-hobbaz.JPG" flags READ mode 0666
+Dec 18 10:09:40 10.71.56.0 a2830095 close "/javierfront.es/img/project-sportyfantv.jpg" bytes read 182022 written 0
+Dec 18 10:09:40 10.71.56.0 a2830095 [10.71.56.0|get|0|182022|0|0|0|2f6a617669657266726f6e742e65732f696d672f70726f6a6563742d73706f72747966616e74762e6a7067|]
+Dec 18 10:09:40 10.71.56.0 a2830095 close "/javierfront.es/img/project-hobbaz.JPG" bytes read 187852 written 0
+Dec 18 10:09:40 10.71.56.0 a2830095 [10.71.56.0|get|0|187852|0|0|0|2f6a617669657266726f6e742e65732f696d672f70726f6a6563742d686f6262617a2e4a5047|]
+Dec 18 10:09:40 10.71.56.0 a2830095 open "/javierfront.es/img/mjandyou.JPG" flags READ mode 0666
+Dec 18 10:09:40 10.71.56.0 a2830095 open "/javierfront.es/img/project-asesoria.JPG" flags READ mode 0666
+Dec 18 10:09:41 10.71.56.0 a2830095 close "/javierfront.es/img/mjandyou.JPG" bytes read 158879 written 0
+Dec 18 10:09:41 10.71.56.0 a2830095 [10.71.56.0|get|1|158879|0|0|0|2f6a617669657266726f6e742e65732f696d672f6d6a616e64796f752e4a5047|]
+Dec 18 10:09:41 10.71.56.0 a2830095 close "/javierfront.es/img/project-asesoria.JPG" bytes read 85820 written 0
+Dec 18 10:09:41 10.71.56.0 a2830095 [10.71.56.0|get|1|85820|0|0|0|2f6a617669657266726f6e742e65732f696d672f70726f6a6563742d617365736f7269612e4a5047|]
+Dec 18 10:09:41 10.71.56.0 a2830095 open "/javierfront.es/img/imgbanner.png" flags READ mode 0666
+Dec 18 10:09:41 10.71.56.0 a2830095 open "/javierfront.es/img/img-propia-sin-fondo2.png" flags READ mode 0666
+Dec 18 10:09:41 10.71.56.0 a2830095 close "/javierfront.es/img/imgbanner.png" bytes read 2011069 written 0
+Dec 18 10:09:41 10.71.56.0 a2830095 [10.71.56.0|get|0|2011069|0|0|0|2f6a617669657266726f6e742e65732f696d672f696d6762616e6e65722e706e67|]
+Dec 18 10:09:41 10.71.56.0 a2830095 close "/javierfront.es/img/img-propia-sin-fondo2.png" bytes read 679623 written 0
+Dec 18 10:09:41 10.71.56.0 a2830095 [10.71.56.0|get|0|679623|0|0|0|2f6a617669657266726f6e742e65732f696d672f696d672d70726f7069612d73696e2d666f6e646f322e706e67|]
+Dec 18 10:09:41 10.71.56.0 a2830095 open "/javierfront.es/img/img-propia-sin-fondo.png" flags READ mode 0666
+Dec 18 10:09:41 10.71.56.0 a2830095 open "/javierfront.es/img/Captura.JPG" flags READ mode 0666
+Dec 18 10:09:41 10.71.56.0 a2830095 close "/javierfront.es/img/img-propia-sin-fondo.png" bytes read 125569 written 0
+Dec 18 10:09:41 10.71.56.0 a2830095 [10.71.56.0|get|0|125569|0|0|0|2f6a617669657266726f6e742e65732f696d672f696d672d70726f7069612d73696e2d666f6e646f2e706e67|]
+Dec 18 10:09:41 10.71.56.0 a2830095 close "/javierfront.es/img/Captura.JPG" bytes read 97659 written 0
+Dec 18 10:09:41 10.71.56.0 a2830095 [10.71.56.0|get|0|97659|0|0|0|2f6a617669657266726f6e742e65732f696d672f436170747572612e4a5047|]
+Dec 18 10:09:41 10.71.56.0 a2830095 open "/javierfront.es/img/icons/x.png" flags READ mode 0666
+Dec 18 10:09:42 10.71.56.0 a2830095 close "/javierfront.es/img/icons/x.png" bytes read 1004 written 0
+Dec 18 10:09:42 10.71.56.0 a2830095 [10.71.56.0|get|1|1004|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f782e706e67|]
+Dec 18 10:09:42 10.71.56.0 a2830095 open "/javierfront.es/img/icons/whatsapp.png" flags READ mode 0666
+Dec 18 10:09:42 10.71.56.0 a2830095 open "/javierfront.es/img/icons/sitio-web.png" flags READ mode 0666
+Dec 18 10:09:42 10.71.56.0 a2830095 close "/javierfront.es/img/icons/whatsapp.png" bytes read 991 written 0
+Dec 18 10:09:42 10.71.56.0 a2830095 [10.71.56.0|get|0|991|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f77686174736170702e706e67|]
+Dec 18 10:09:42 10.71.56.0 a2830095 close "/javierfront.es/img/icons/sitio-web.png" bytes read 634 written 0
+Dec 18 10:09:42 10.71.56.0 a2830095 [10.71.56.0|get|0|634|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f736974696f2d7765622e706e67|]
+Dec 18 10:09:42 10.71.56.0 a2830095 open "/javierfront.es/img/icons/llamada-saliente.png" flags READ mode 0666
+Dec 18 10:09:42 10.71.56.0 a2830095 open "/javierfront.es/img/icons/linkedin.png" flags READ mode 0666
+Dec 18 10:09:42 10.71.56.0 a2830095 close "/javierfront.es/img/icons/llamada-saliente.png" bytes read 924 written 0
+Dec 18 10:09:42 10.71.56.0 a2830095 [10.71.56.0|get|0|924|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f6c6c616d6164612d73616c69656e74652e706e67|]
+Dec 18 10:09:42 10.71.56.0 a2830095 close "/javierfront.es/img/icons/linkedin.png" bytes read 621 written 0
+Dec 18 10:09:42 10.71.56.0 a2830095 [10.71.56.0|get|0|621|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f6c696e6b6564696e2e706e67|]
+Dec 18 10:09:42 10.71.56.0 a2830095 open "/javierfront.es/img/icons/js.png" flags READ mode 0666
+Dec 18 10:09:42 10.71.56.0 a2830095 open "/javierfront.es/img/icons/instagram.png" flags READ mode 0666
+Dec 18 10:09:42 10.71.56.0 a2830095 close "/javierfront.es/img/icons/js.png" bytes read 540 written 0
+Dec 18 10:09:42 10.71.56.0 a2830095 [10.71.56.0|get|0|540|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f6a732e706e67|]
+Dec 18 10:09:42 10.71.56.0 a2830095 close "/javierfront.es/img/icons/instagram.png" bytes read 998 written 0
+Dec 18 10:09:42 10.71.56.0 a2830095 [10.71.56.0|get|0|998|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f696e7374616772616d2e706e67|]
+Dec 18 10:09:42 10.71.56.0 a2830095 open "/javierfront.es/img/icons/icon-maintenance.png" flags READ mode 0666
+Dec 18 10:09:42 10.71.56.0 a2830095 open "/javierfront.es/img/icons/icon-veloz.png" flags READ mode 0666
+Dec 18 10:09:43 10.71.56.0 a2830095 close "/javierfront.es/img/icons/icon-maintenance.png" bytes read 1209 written 0
+Dec 18 10:09:43 10.71.56.0 a2830095 [10.71.56.0|get|1|1209|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f69636f6e2d6d61696e74656e616e63652e706e67|]
+Dec 18 10:09:43 10.71.56.0 a2830095 close "/javierfront.es/img/icons/icon-veloz.png" bytes read 1476 written 0
+Dec 18 10:09:43 10.71.56.0 a2830095 [10.71.56.0|get|1|1476|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f69636f6e2d76656c6f7a2e706e67|]
+Dec 18 10:09:43 10.71.56.0 a2830095 open "/javierfront.es/img/icons/icon-integrations.png" flags READ mode 0666
+Dec 18 10:09:43 10.71.56.0 a2830095 open "/javierfront.es/img/icons/icon-design.png" flags READ mode 0666
+Dec 18 10:09:43 10.71.56.0 a2830095 close "/javierfront.es/img/icons/icon-integrations.png" bytes read 1161 written 0
+Dec 18 10:09:43 10.71.56.0 a2830095 [10.71.56.0|get|0|1161|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f69636f6e2d696e746567726174696f6e732e706e67|]
+Dec 18 10:09:43 10.71.56.0 a2830095 close "/javierfront.es/img/icons/icon-design.png" bytes read 832 written 0
+Dec 18 10:09:43 10.71.56.0 a2830095 [10.71.56.0|get|0|832|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f69636f6e2d64657369676e2e706e67|]
+Dec 18 10:09:43 10.71.56.0 a2830095 open "/javierfront.es/img/icons/icon-code.png" flags READ mode 0666
+Dec 18 10:09:43 10.71.56.0 a2830095 open "/javierfront.es/img/icons/html.png" flags READ mode 0666
+Dec 18 10:09:43 10.71.56.0 a2830095 close "/javierfront.es/img/icons/icon-code.png" bytes read 913 written 0
+Dec 18 10:09:43 10.71.56.0 a2830095 [10.71.56.0|get|0|913|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f69636f6e2d636f64652e706e67|]
+Dec 18 10:09:43 10.71.56.0 a2830095 close "/javierfront.es/img/icons/html.png" bytes read 848 written 0
+Dec 18 10:09:43 10.71.56.0 a2830095 [10.71.56.0|get|0|848|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f68746d6c2e706e67|]
+Dec 18 10:09:43 10.71.56.0 a2830095 open "/javierfront.es/img/icons/github.png" flags READ mode 0666
+Dec 18 10:09:43 10.71.56.0 a2830095 close "/javierfront.es/img/icons/github.png" bytes read 899 written 0
+Dec 18 10:09:43 10.71.56.0 a2830095 [10.71.56.0|get|0|899|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f6769746875622e706e67|]
+Dec 18 10:09:43 10.71.56.0 a2830095 open "/javierfront.es/img/icons/favicon.png" flags READ mode 0666
+Dec 18 10:09:43 10.71.56.0 a2830095 open "/javierfront.es/img/icons/email.png" flags READ mode 0666
+Dec 18 10:09:43 10.71.56.0 a2830095 close "/javierfront.es/img/icons/favicon.png" bytes read 667 written 0
+Dec 18 10:09:43 10.71.56.0 a2830095 [10.71.56.0|get|0|667|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f66617669636f6e2e706e67|]
+Dec 18 10:09:44 10.71.56.0 a2830095 close "/javierfront.es/img/icons/email.png" bytes read 618 written 0
+Dec 18 10:09:44 10.71.56.0 a2830095 [10.71.56.0|get|1|618|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f656d61696c2e706e67|]
+Dec 18 10:09:44 10.71.56.0 a2830095 open "/javierfront.es/img/icons/disponible.png" flags READ mode 0666
+Dec 18 10:09:44 10.71.56.0 a2830095 open "/javierfront.es/img/icons/dispo.png" flags READ mode 0666
+Dec 18 10:09:44 10.71.56.0 a2830095 close "/javierfront.es/img/icons/disponible.png" bytes read 836 written 0
+Dec 18 10:09:44 10.71.56.0 a2830095 [10.71.56.0|get|0|836|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f646973706f6e69626c652e706e67|]
+Dec 18 10:09:44 10.71.56.0 a2830095 close "/javierfront.es/img/icons/dispo.png" bytes read 578 written 0
+Dec 18 10:09:44 10.71.56.0 a2830095 [10.71.56.0|get|0|578|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f646973706f2e706e67|]
+Dec 18 10:09:44 10.71.56.0 a2830095 open "/javierfront.es/img/icons/diseno-responsivo.png" flags READ mode 0666
+Dec 18 10:09:44 10.71.56.0 a2830095 open "/javierfront.es/img/icons/cv.png" flags READ mode 0666
+Dec 18 10:09:44 10.71.56.0 a2830095 close "/javierfront.es/img/icons/diseno-responsivo.png" bytes read 1107 written 0
+Dec 18 10:09:44 10.71.56.0 a2830095 [10.71.56.0|get|0|1107|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f646973656e6f2d726573706f6e7369766f2e706e67|]
+Dec 18 10:09:44 10.71.56.0 a2830095 close "/javierfront.es/img/icons/cv.png" bytes read 748 written 0
+Dec 18 10:09:44 10.71.56.0 a2830095 [10.71.56.0|get|0|748|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f63762e706e67|]
+Dec 18 10:09:44 10.71.56.0 a2830095 open "/javierfront.es/img/icons/css.png" flags READ mode 0666
+Dec 18 10:09:44 10.71.56.0 a2830095 open "/javierfront.es/json/services.js" flags READ mode 0666
+Dec 18 10:09:44 10.71.56.0 a2830095 close "/javierfront.es/img/icons/css.png" bytes read 629 written 0
+Dec 18 10:09:44 10.71.56.0 a2830095 [10.71.56.0|get|0|629|0|0|0|2f6a617669657266726f6e742e65732f696d672f69636f6e732f6373732e706e67|]
+Dec 18 10:09:44 10.71.56.0 a2830095 close "/javierfront.es/json/services.js" bytes read 685 written 0
+Dec 18 10:09:44 10.71.56.0 a2830095 [10.71.56.0|get|0|685|0|0|0|2f6a617669657266726f6e742e65732f6a736f6e2f73657276696365732e6a73|]
+Dec 18 10:09:45 10.71.56.0 a2830095 open "/javierfront.es/json/effect-scroll.js" flags READ mode 0666
+Dec 18 10:09:45 10.71.56.0 a2830095 open "/javierfront.es/json/navbar.js" flags READ mode 0666
+Dec 18 10:09:45 10.71.56.0 a2830095 close "/javierfront.es/json/effect-scroll.js" bytes read 638 written 0
+Dec 18 10:09:45 10.71.56.0 a2830095 [10.71.56.0|get|0|638|0|0|0|2f6a617669657266726f6e742e65732f6a736f6e2f6566666563742d7363726f6c6c2e6a73|]
+Dec 18 10:09:45 10.71.56.0 a2830095 close "/javierfront.es/json/navbar.js" bytes read 612 written 0
+Dec 18 10:09:45 10.71.56.0 a2830095 [10.71.56.0|get|0|612|0|0|0|2f6a617669657266726f6e742e65732f6a736f6e2f6e61766261722e6a73|]
+Dec 18 10:09:45 10.71.56.0 a2830095 open "/javierfront.es/json/letter-animated.js" flags READ mode 0666
+Dec 18 10:09:45 10.71.56.0 a2830095 close "/javierfront.es/json/letter-animated.js" bytes read 589 written 0
+Dec 18 10:09:45 10.71.56.0 a2830095 [10.71.56.0|get|0|589|0|0|0|2f6a617669657266726f6e742e65732f6a736f6e2f6c65747465722d616e696d617465642e6a73|]
+Dec 18 10:09:45 10.71.56.0 a2830095 open "/logs/access.log.50.4.gz" flags READ mode 0666
+Dec 18 10:09:45 10.71.56.0 a2830095 open "/logs/access.log.50.2.gz" flags READ mode 0666
+Dec 18 10:09:45 10.71.56.0 a2830095 close "/logs/access.log.50.4.gz" bytes read 1578 written 0
+Dec 18 10:09:45 10.71.56.0 a2830095 [10.71.56.0|get|0|1578|0|0|0|2f6c6f67732f6163636573732e6c6f672e35302e342e677a|]
+Dec 18 10:09:45 10.71.56.0 a2830095 close "/logs/access.log.50.2.gz" bytes read 3563 written 0
+Dec 18 10:09:45 10.71.56.0 a2830095 [10.71.56.0|get|0|3563|0|0|0|2f6c6f67732f6163636573732e6c6f672e35302e322e677a|]
+Dec 18 10:09:45 10.71.56.0 a2830095 open "/logs/access.log.50.1.gz" flags READ mode 0666
+Dec 18 10:09:45 10.71.56.0 a2830095 open "/logs/access.log.44.gz" flags READ mode 0666
+Dec 18 10:09:45 10.71.56.0 a2830095 close "/logs/access.log.50.1.gz" bytes read 1571 written 0
+Dec 18 10:09:45 10.71.56.0 a2830095 [10.71.56.0|get|0|1571|0|0|0|2f6c6f67732f6163636573732e6c6f672e35302e312e677a|]
+Dec 18 10:09:46 10.71.56.0 a2830095 close "/logs/access.log.44.gz" bytes read 11154 written 0
+Dec 18 10:09:46 10.71.56.0 a2830095 [10.71.56.0|get|1|11154|0|0|0|2f6c6f67732f6163636573732e6c6f672e34342e677a|]
+Dec 18 10:09:46 10.71.56.0 a2830095 open "/logs/access.log.51.3.gz" flags READ mode 0666
+Dec 18 10:09:46 10.71.56.0 a2830095 open "/logs/access.log.51.1.gz" flags READ mode 0666
+Dec 18 10:09:46 10.71.56.0 a2830095 close "/logs/access.log.51.1.gz" bytes read 1833 written 0
+Dec 18 10:09:46 10.71.56.0 a2830095 [10.71.56.0|get|0|1833|0|0|0|2f6c6f67732f6163636573732e6c6f672e35312e312e677a|]
+Dec 18 10:09:46 10.71.56.0 a2830095 close "/logs/access.log.51.3.gz" bytes read 1739 written 0
+Dec 18 10:09:46 10.71.56.0 a2830095 [10.71.56.0|get|0|1739|0|0|0|2f6c6f67732f6163636573732e6c6f672e35312e332e677a|]
+Dec 18 10:09:46 10.71.56.0 a2830095 open "/logs/access.log.49.gz" flags READ mode 0666
+Dec 18 10:09:46 10.71.56.0 a2830095 open "/logs/sftp.log.50.gz" flags READ mode 0666
+Dec 18 10:09:46 10.71.56.0 a2830095 close "/logs/access.log.49.gz" bytes read 9383 written 0
+Dec 18 10:09:46 10.71.56.0 a2830095 [10.71.56.0|get|0|9383|0|0|0|2f6c6f67732f6163636573732e6c6f672e34392e677a|]
+Dec 18 10:09:46 10.71.56.0 a2830095 close "/logs/sftp.log.50.gz" bytes read 6601 written 0
+Dec 18 10:09:46 10.71.56.0 a2830095 [10.71.56.0|get|0|6601|0|0|0|2f6c6f67732f736674702e6c6f672e35302e677a|]
+Dec 18 10:09:46 10.71.56.0 a2830095 open "/logs/access.log.47.gz" flags READ mode 0666
+Dec 18 10:09:46 10.71.56.0 a2830095 open "/logs/access.log.46.gz" flags READ mode 0666
+Dec 18 10:09:46 10.71.56.0 a2830095 close "/logs/access.log.47.gz" bytes read 12323 written 0
+Dec 18 10:09:46 10.71.56.0 a2830095 [10.71.56.0|get|0|12323|0|0|0|2f6c6f67732f6163636573732e6c6f672e34372e677a|]
+Dec 18 10:09:46 10.71.56.0 a2830095 close "/logs/access.log.46.gz" bytes read 11096 written 0
+Dec 18 10:09:46 10.71.56.0 a2830095 [10.71.56.0|get|0|11096|0|0|0|2f6c6f67732f6163636573732e6c6f672e34362e677a|]
+Dec 18 10:09:46 10.71.56.0 a2830095 open "/logs/access.log.50.5.gz" flags READ mode 0666
+Dec 18 10:09:47 10.71.56.0 a2830095 open "/logs/access.log.50.7.gz" flags READ mode 0666
+Dec 18 10:09:47 10.71.56.0 a2830095 close "/logs/access.log.50.5.gz" bytes read 2234 written 0
+Dec 18 10:09:47 10.71.56.0 a2830095 [10.71.56.0|get|1|2234|0|0|0|2f6c6f67732f6163636573732e6c6f672e35302e352e677a|]
+Dec 18 10:09:47 10.71.56.0 a2830095 open "/logs/sftp.log.48.gz" flags READ mode 0666
+Dec 18 10:09:47 10.71.56.0 a2830095 close "/logs/access.log.50.7.gz" bytes read 2490 written 0
+Dec 18 10:09:47 10.71.56.0 a2830095 [10.71.56.0|get|0|2490|0|0|0|2f6c6f67732f6163636573732e6c6f672e35302e372e677a|]
+Dec 18 10:09:47 10.71.56.0 a2830095 close "/logs/sftp.log.48.gz" bytes read 4567 written 0
+Dec 18 10:09:47 10.71.56.0 a2830095 [10.71.56.0|get|0|4567|0|0|0|2f6c6f67732f736674702e6c6f672e34382e677a|]
+Dec 18 10:09:47 10.71.56.0 a2830095 open "/logs/access.log.45.gz" flags READ mode 0666
+Dec 18 10:09:47 10.71.56.0 a2830095 open "/logs/access.log.43.gz" flags READ mode 0666
+Dec 18 10:09:47 10.71.56.0 a2830095 close "/logs/access.log.45.gz" bytes read 4398 written 0
+Dec 18 10:09:47 10.71.56.0 a2830095 [10.71.56.0|get|0|4398|0|0|0|2f6c6f67732f6163636573732e6c6f672e34352e677a|]
+Dec 18 10:09:47 10.71.56.0 a2830095 close "/logs/access.log.43.gz" bytes read 10398 written 0
+Dec 18 10:09:47 10.71.56.0 a2830095 [10.71.56.0|get|0|10398|0|0|0|2f6c6f67732f6163636573732e6c6f672e34332e677a|]
+Dec 18 10:09:47 10.71.56.0 a2830095 open "/logs/sftp.log.44.gz" flags READ mode 0666
+Dec 18 10:09:47 10.71.56.0 a2830095 open "/logs/access.log.48.gz" flags READ mode 0666
+Dec 18 10:09:47 10.71.56.0 a2830095 close "/logs/sftp.log.44.gz" bytes read 3388 written 0
+Dec 18 10:09:47 10.71.56.0 a2830095 [10.71.56.0|get|0|3388|0|0|0|2f6c6f67732f736674702e6c6f672e34342e677a|]
+Dec 18 10:09:47 10.71.56.0 a2830095 close "/logs/access.log.48.gz" bytes read 12577 written 0
+Dec 18 10:09:47 10.71.56.0 a2830095 [10.71.56.0|get|0|12577|0|0|0|2f6c6f67732f6163636573732e6c6f672e34382e677a|]
+Dec 18 10:09:47 10.71.56.0 a2830095 open "/logs/sftp.log.47.gz" flags READ mode 0666
+Dec 18 10:09:47 10.71.56.0 a2830095 open "/logs/sftp.log" flags READ mode 0666

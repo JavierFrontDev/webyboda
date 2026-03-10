@@ -1,0 +1,331 @@
+:root {
+  --primary: #3bbcff;
+  --bg-main: #0b1220;
+  --bg-card: #111a2e;
+  --text-main: #ffffff;
+  --border-main: rgba(255,255,255,0.1);
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont;
+  background: var(--bg-main);
+  color: var(--text-main);
+  min-height: 100vh;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+/* 🌞 CLARO */
+html[data-theme="light"] {
+  --bg-main: #f5f7fb;
+  --bg-card: #ffffff;
+  --text-main: #0b1220;
+  --border-main: rgba(0,0,0,0.12);
+}
+
+/* 🌙 OSCURO */
+html[data-theme="dark"] {
+  --bg-main: #0b1220;
+  --bg-card: #111a2e;
+  --text-main: #ffffff;
+  --border-main: rgba(255,255,255,0.12);
+}
+
+/* Header */
+.app-header {
+  position: relative;
+  padding: 20px;
+  text-align: center;
+}
+
+.logout-btn {
+  position: absolute;
+  left: 16px;
+  top: 20px;
+  background: transparent;
+  border: 1px solid var(--border-main);
+  color: var(--text-main);
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.title-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 28px;
+  height: 28px;
+}
+
+/* View tabs */
+.view-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.view-tab {
+  padding: 8px 14px;
+  border-radius: 16px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-main);
+  color: var(--text-main);
+  font-size: 13px;
+}
+
+.view-tab.active {
+  background: var(--primary);
+  border-color: var(--primary);
+}
+
+/* Progress */
+.progress-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+svg circle {
+  fill: none;
+  stroke: rgba(255,255,255,0.1);
+  stroke-width: 8;
+}
+
+#progressCircle {
+  stroke: var(--primary);
+  transform: rotate(-90deg);
+  transform-origin: center;
+}
+
+#progressText {
+  margin-top: -70px;
+  font-size: 18px;
+}
+
+/* Goals */
+.goal-list {
+  list-style: none;
+  padding: 0 16px 120px;
+  margin: 0;
+}
+
+.goal-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-main);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.goal-actions button {
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-size: 18px;
+  margin-left: 8px;
+}
+
+/* Bottom bar */
+.bottom-bar {
+  position: fixed;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.add-main {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: none;
+  background: var(--primary);
+  color: #fff;
+  font-size: 28px;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: var(--bg-card);
+  border-radius: 20px;
+  padding: 20px;
+  width: 90%;
+  max-width: 340px;
+}
+
+.modal-content input,
+.modal-content select {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid var(--border-main);
+  background: transparent;
+  color: var(--text-main);
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.modal-actions button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+}
+
+.modal-actions button:last-child {
+  background: var(--primary);
+  color: #fff;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  bottom: 90px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--primary);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 20px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.toast.show {
+  opacity: 1;
+}
+
+/* =========================
+   🌗 BOTÓN TEMA CLARO / OSCURO
+   ========================= */
+
+.theme-toggle {
+  position: absolute;
+  right: 16px;
+  top: 20px;
+
+  background: transparent;
+  border: 1px solid var(--border-main);
+  color: var(--text-main);
+
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 16px;
+  cursor: pointer;
+}
+
+
+/* */
+
+/* Tarjetas */
+.goal-card {
+  background: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border-main);
+}
+
+/* Barra superior */
+.view-tab {
+  background: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border-main);
+}
+
+.view-tab.active {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* Barra inferior */
+.bottom-bar {
+  background: transparent;
+}
+
+/* SVG progreso */
+svg circle {
+  stroke: var(--border-main);
+}
+
+#progressCircle {
+  stroke: var(--primary);
+}
+
+/* =========================
+   📊 PROGRESO POR OBJETIVO
+   ========================= */
+
+.goal-main {
+  flex: 1;
+}
+
+.goal-text {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.goal-progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.progress-bar {
+  flex: 1;
+  height: 8px;
+  background: var(--border-main);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--primary);
+  width: 0;
+  border-radius: 6px;
+  transition: width 0.3s ease;
+}
+
+.progress-label {
+  font-size: 12px;
+  opacity: 0.7;
+  white-space: nowrap;
+}

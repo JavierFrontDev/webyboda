@@ -1,0 +1,330 @@
+* {
+    box-sizing: border-box;
+    font-family: system-ui, sans-serif;
+}
+
+body {
+    background: #0f172a;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #e5e7eb;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 360px;
+    background: #020617;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 14px;
+    border: none;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 14px;
+    border: none;
+    background: #38bdf8;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+button.secondary {
+    background: transparent;
+    color: #38bdf8;
+}
+
+#error {
+    margin-top: 12px;
+    color: #f87171;
+    font-size: 14px;
+}
+
+/* =========================
+   BOTÓN CERRAR SESIÓN
+   ========================= */
+
+.logout-btn {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+
+    background: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+
+    cursor: pointer;
+    backdrop-filter: blur(6px);
+}
+
+.logout-btn:hover {
+    background: rgba(56, 189, 248, 0.25);
+}
+
+
+@media (max-width: 430px) {
+    .logout-btn {
+        top: 12px;
+        right: 12px;
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+}
+
+
+/* =========================
+   📱 LOGIN RESPONSIVE iOS
+   ========================= */
+
+html, body {
+    height: 100%;
+}
+
+body {
+    min-height: 100dvh; /* altura real iOS */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: env(safe-area-inset-top) 16px env(safe-area-inset-bottom);
+}
+
+/* CONTENEDOR LOGIN */
+.login-container {
+    width: 100%;
+    max-width: 360px;
+    padding: 24px;
+    border-radius: 20px;
+}
+
+/* INPUTS */
+.login-container input {
+    font-size: 16px; /* evita zoom iOS */
+    padding: 14px;
+}
+
+/* BOTONES */
+.login-container button {
+    font-size: 15px;
+    padding: 14px;
+}
+
+/* TOGGLE LOGIN / REGISTRO */
+.hidden {
+    display: none;
+}
+
+.link {
+    margin-top: 14px;
+    color: #38bdf8;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.span-creando-cuenta {
+    display: block;
+    margin-bottom: 16px;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+/* =========================
+   MOSTRAR / OCULTAR PASSWORD
+   ========================= */
+
+.password-field {
+    position: relative;
+    width: 100%;
+}
+
+.password-field input {
+    width: 100%;
+    padding-right: 52px; /* espacio real para el icono */
+}
+
+.toggle-password {
+    position: absolute;
+    top: 43%;
+    right: 18px; /* 👈 pegado al borde derecho */
+    transform: translateY(-50%);
+
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    font-size: 18px;
+    line-height: 1;
+    color: #94a3b8;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#forgotPassword {
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-wrapper input {
+    width: 100%;
+    padding-right: 42px; /* espacio para el ojo */
+}
+
+.toggle-password {
+    position: absolute;
+    top: 50%;
+    right: 14px;
+    transform: translateY(-50%);
+
+    font-size: 18px;
+    cursor: pointer;
+    user-select: none;
+
+    opacity: 0.6;
+}
+
+.app-subtitle {
+    font-size: 14px;
+    color: #94a3b8;
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   🌗 THEMES
+   ========================= */
+
+:root {
+    --bg: #020617;
+    --card: #020617;
+    --text: #e5e7eb;
+    --input: #ffffff;
+    --primary: #38bdf8;
+}
+
+/* MODO CLARO */
+[data-theme="light"] {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #020617;
+    --input: #ffffff;
+    --primary: #0284c7;
+}
+
+/* APLICACIÓN */
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+.container {
+    background: var(--container-bg);
+}
+
+.login-container {
+    background: var(--card);
+}
+
+input {
+    background: var(--input);
+}
+
+li {
+    background: var(--card);
+    border: 1px solid var(--border);
+}
+
+.bottom-bar {
+    background: rgba( var(--container-bg), 0.95 );
+}
+
+.logout-btn {
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+.theme-toggle {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+
+    background: rgba(56, 189, 248, 0.15);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    color: var(--primary);
+
+        /* 🔑 CLAVE PARA CENTRAR EL ICONO */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+    line-height: 1;
+    padding: 0;
+
+    cursor: pointer;
+}
+
+.login-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.login-logo {
+    width: 120px; 
+    height: 120px;
+    margin-bottom: 12px;
+}
+
+.login-header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.login-header .subtitle {
+    margin-top: 6px;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+/* Logo por defecto (modo claro) */
+.app-logo {
+  width: 36px;
+  height: 36px;
+}
+
+/* Modo oscuro: invertimos solo el logo */
+html[data-theme="dark"] .app-logo {
+  filter: invert(1) brightness(1.2);
+}

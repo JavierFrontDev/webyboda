@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Confirmación ~ Rocío & Antonio</title>
+    <link rel="icon" href="./img/icons/favicon.png">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+
+            <div class="logo">
+                <h1>
+                    <a href="./index.html" style="text-decoration: none; color: black; font-family: 'PlayFair';">
+                        R & A
+                    </a>
+
+                </h1>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="ul_link">
+                    <li class="link">
+                        <a href="./index.html">
+                            INICIO
+                        </a>
+                    </li>
+                    <li class="link">
+                        <a href="./index.html#nosotros">
+                            NOSOTROS
+                        </a>
+                    </li>
+                    <li class="link">
+                        <a href="./index.html#como-llegar">
+                            COMO LLEGAR
+                        </a>
+                    </li>
+                    <li class="link">
+                        <a href="#">
+                            ASISTENCIA
+                        </a>
+                    </li>
+                    <li class="link">
+                        <a href="./index.html#weddingtime">
+                            HORARIOS
+                        </a>
+                    </li>
+                    <li class="link">
+                        <a href="./index.html#contacto-form">
+                            CONTACTO
+                        </a>
+                    </li>
+
+                    <li class="link">
+                        <a href="./index.html#preguntas-frecuentes">
+                            PREGUNTAS FRECUENTES
+                        </a>
+                    </li>
+            </ul>
+        </nav>
+    </header>
+<script src="./script/navbar.js"></script>
+    
+    <audio id="miAudio" loop>
+        <source src="./mp3/nuestra-cancion.mp3" type="audio/mpeg" />
+        Tu navegador no soporta audio.
+    </audio>
+   <button id="audio-button" aria-label="Reproducir o pausar música">
+    <svg id="play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <polygon points="5,3 19,12 5,21"></polygon>
+    </svg>
+    <svg id="pause-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display: none;">
+      <rect x="6" y="4" width="4" height="16"></rect>
+      <rect x="14" y="4" width="4" height="16"></rect>
+    </svg>
+  </button>
+
+
+
+<section class="formulario-asistencia">
+    <form id="bodaForm"> 
+        <h2>Confirma tu asistencia a nuestro enlace</h2>    
+            <div class="mensaje-recordatorio">
+                <div class="flexMessageImg">
+                    <img src="./img/icons/icon-message.png" alt="Aviso importante">
+                </div>
+                    <p>
+                        <strong>¡Recuerda!</strong> Es <strong>obligatorio</strong> confirmar tu asistencia antes del <strong>20 de abril</strong> para poder asitir a la boda.
+                    </p>
+            </div>
+  
+        <label><input type="radio" name="asistencia" value="si" checked> Sí, asistiré a la boda.</label><br>
+        <label><input type="radio" name="asistencia" value="no"> No, no voy a poder asistir a la boda.</label>
+      
+        <div class="nombreLabel">
+          <label>Nombre completo *</label>
+          <input type="text" name="nombre" required>
+        </div>
+        <div class="nombreLabel">
+          <label>Apellidos *</label>
+          <input type="text" name="apellido" required>
+        </div>
+        <div class="nombreLabel">
+          <label>Correo electrónico *</label>
+          <input type="email" name="email" required>
+        </div>
+      
+        <div class="llevoAcompañante">
+          <input type="checkbox" id="acompananteCheckbox" name="acompananteCheckbox"> <label for="acompananteCheckbox">Voy a llevar un acompañante</label>
+          
+        </div>
+      
+        <div id="acompananteCampos" style="display: none; margin-top: 10px;">
+          <label>Nombre del acompañante</label>
+          <input type="text" name="nombre_acompanante">
+      
+          <label style="margin-top: 10px;">Apellidos del acompañante</label>
+          <input type="text" name="apellido_acompanante">
+        </div>
+      
+        <div class="transporteUtilizaras">
+          <label>¿Qué transporte utilizarás para acudir? *</label>
+          <div>
+            <input type="radio" id="transporte_si" name="transporte" value="Coche propio">
+            <label for="transporte_si">Vehículo propio</label>
+          </div>
+          <div>
+            <input type="radio" id="transporte_no" name="transporte" value="Autobus" checked>
+            <label for="transporte_no">Autobús <strong>(Gratuito)</strong></label>
+          </div>
+        </div>
+
+        <div id="ninosSection" class="nombreLabel">
+            <label>¿Te acompañarán tus hijos?</label><br>
+                <select name="ninos">
+                    <option value="0" selected>0</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                </select>
+        </div>
+      
+        <div id="alergiaSection" class="nombreLabel">
+            <label>¿Tienes alguna intolerancia o alergía (Gluten, Lactosa, Huevo...)? <b>¡Escríbela aquí!</b></label>
+            <input type="text" name="alergia">
+        </div>
+
+        <div id="cancionSection" class="nombreLabel">
+            <label>Si tienes alguna <strong>canción favorita</strong> y quieres que suene en la boda... <strong>¡Escríbela aquí!</strong></label>
+            <input type="text" name="cancion">
+        </div>
+
+        <p style="font-weight: 700; color: #797069; margin: 20px 0px; letter-spacing: .5px;">
+            Todos los apartados marcados con el símbolo * son obligatorios para confirmar la asistencia al enlace matrimonial
+        </p>
+        
+        <button type="submit" id="submit-btn" style="color: #5a4e45;">Confirmar asistencia</button>
+    </form>
+
+
+    
+    <div id="loading-spinner" class="hidden" style="text-align: center;">
+        <div class="loader"></div> 
+        <p style="font-weight: 600; color: #5a4e45; margin-top: 10px;">Procesando tu confirmación...</p>
+    </div>
+
+    <div id="mensajeConfirmacion" class="hidden" style="margin-top: 2rem; 
+                                    text-align: center; 
+                                    font-size: 18px; 
+                                    font-weight: 600; 
+                                    color: #5a4e45; 
+                                    padding: 50px 20px;"> 
+        
+        <h2 style="font-size: 32px; color: #a69888; margin-bottom: 20px;">¡Confirmación Exitosa!</h2>
+        <p>¡Gracias! Has confirmado correctamente tu asistencia a nuestra boda.</p>
+        <p style="font-size: 16px; margin-top: 15px;">
+            En breve recibirás un correo electrónico en tu bandeja de entrada con todos los detalles de tu confirmación.
+        </p>
+
+        <a href="./index.html" style="display: inline-block; 
+                                      margin-top: 30px; 
+                                      padding: 10px 20px; 
+                                      border: 1px solid #5a4e45; 
+                                      text-decoration: none; 
+                                      color: #5a4e45;">Volver al Inicio</a>
+    </div>
+</section>
+
+<footer class="footer-web" id="contacto">
+    <div class="flex-footer">
+        <div class="contactanos">
+            <h2>
+                Si aún tienes alguna duda...
+            </h2>
+            <p style="text-align: center;">
+                Llámanos en cualquier momento
+                <span><strong><br>(+34) 691 015 229 🧑🏽 - (+34) 666 935 459 👩🏻
+
+                </strong></span>
+            </p>
+            <p style="text-align: center;">
+                Contáctanos por correo electrónico
+                <span><strong><br><a href="mailto:contacto@bodarocioyantonio.es" style="color: black;">contacto@bodarocioyantonio.es</a>
+
+                </strong></span>
+            </p>
+                <div class="creador-web-footer">
+                    <p>
+                        2026 ~ Sitio web creado por <strong><a href="http://bodarocioyantonio.es/webyboda.com/" target="_blank">WebyBoda.com ©</a></strong>
+                    </p>
+                </div>
+
+        </div>
+        <div class="navbar-footer">
+            <ul class="ul_link_footer">
+                <li class="link_footer">
+                    <a href="#">
+                        INICIO
+                    </a>
+                </li>
+                <li class="link_footer">
+                    <a href="#nosotros">
+                        NOSOTROS
+                    </a>
+                </li>
+                <li class="link_footer">
+                    <a href="#como-llegar">
+                        COMO LLEGAR
+                    </a>
+                </li>
+                <li class="link_footer">
+                    <a href="./confirm.html">
+                        ASISTENCIA
+                    </a>
+                </li>
+                <li class="link_footer">
+                    <a href="#contacto">
+                        CONTACTO
+                    </a>
+                </li>
+
+                <li class="link_footer">
+                    <a href="#preguntas-frecuentes">
+                        PREGUNTAS FRECUENTES
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+
+<!--Scripts en diferente carpeta a la web pero asociados en localhost-->
+<script src="./script/script-asistencia.js"></script>
+<script src="./script/zoom-image.js"></script>
+<script src="./script/music.js"></script>
+<script src="./script/faq.js"></script>
+<script src="./script/contador-index.js"></script>
+<script src="./script/scroll-.animation.js"></script>
+<script src="./script/scroll-smooth.js"></script>
+<script src="./script/galeria-index-libreria.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3.5.0/dist/jquery.fancybox.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+</body>
+</html>

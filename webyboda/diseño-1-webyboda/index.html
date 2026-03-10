@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Nuestra boda ~ Rocío & Antonio</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="icon" href="./img/icons/favicon.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3.5.0/dist/jquery.fancybox.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+
+            <div class="logo">
+                <h1>
+                    <a href="./index.html" style="text-decoration: none; color: black; font-family: 'PlayFair';">
+                        R & A
+                    </a>
+
+                </h1>
+            </div>
+
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="ul_link">
+                    <li class="link">
+                        <a href="#">
+                            INICIO
+                        </a>
+                    </li>
+                    <li class="link">
+                        <a href="#nosotros">
+                            NOSOTROS
+                        </a>
+                    </li>
+                    <li class="link">
+                        <a href="#como-llegar">
+                            COMO LLEGAR
+                        </a>
+                    </li>
+                    <li class="link">
+                        <a href="./confirm.html">
+                            ASISTENCIA
+                        </a>
+                    </li>
+                    <li class="link">
+                        <a href="#weddingtime">
+                            HORARIOS
+                        </a>
+                    </li>
+                    <li class="link">
+                        <a href="#contacto-form">
+                            CONTACTO
+                        </a>
+                    </li>
+
+                    <li class="link">
+                        <a href="#preguntas-frecuentes">
+                            PREGUNTAS FRECUENTES
+                        </a>
+                    </li>
+                    
+            </ul>
+        </nav>
+    </header>
+    <script src="./json/navbar.js"></script>
+    
+    <!--Sonido de la web con boton para pausar o reproducir cuando se quiera-->
+
+  <audio id="miAudio" loop>
+    <source src="./mp3/nuestra-cancion.mp3" type="audio/mpeg" />
+    ¡Oh, vaya!, Tu dispositivo no soporta audio y no sonará la canción solicitada...
+  </audio>
+
+   <button id="audio-button" aria-label="Reproducir o pausar música">
+    <svg id="play-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+      <polygon points="5,3 19,12 5,21"></polygon>
+    </svg>
+    <svg id="pause-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" style="display: none;">
+      <rect x="6" y="4" width="4" height="16"></rect>
+      <rect x="14" y="4" width="4" height="16"></rect>
+    </svg>
+  </button>
+
+
+
+    <section class="hero-banner">
+
+        <div class="flex-column-title">
+            <div class="h2-title-column">
+                <div class="flex-icon-anillo-text">
+                    <div class="text-boda-bienvenida">
+                        <h2>
+                            ¡Te damos la bienvenida a nuestro gran día 💍!
+                        </h2>
+                    </div>
+                    <!--<div class="icon-anillos">
+                        <img src="./img/icons/anillos-boda.png" alt="icon anillo">&nbsp;
+                    </div>-->
+                </div>
+
+            </div>
+            
+            <div class="h1-title-column">
+                <h1>
+                    Antonio & Rocío
+                </h1>
+            </div>
+        </div>
+
+        <div class="site-text-photo">
+            <div class="site-text">
+                <!--<p>
+                    Sábado, 02 de Mayo de 2026 Capilla de Los Marineros Real Club de Golf, Montequinto 
+                </p>-->
+            <a href="./confirm.html">
+                <button class="button-confirm">
+                        CONFIRMAR ASISTENCIA
+                </button>
+            </a>
+
+            </div>
+            
+            <div class="img-photo">
+
+                <div class="contador-boda">
+                    <h2>
+                        CUENTA ATRÁS PARA EL "SI, QUIERO"
+                    </h2>
+                    <span id="dias">00</span>&nbsp;d&nbsp;:&nbsp;<span id="horas">00</span>&nbsp;h&nbsp;:&nbsp;<span id="minutos">00</span>&nbsp;m&nbsp;:&nbsp;<span id="segundos">00</span>&nbsp;s
+                </div>
+                <img src="./img/fotoperropareja.avif" alt="Foto banner hero">
+            </div>
+        </div>
+
+    </section>
+
+    <section class="nuestra-historia" id="nosotros">
+
+    <div class="flex-historia-amor">
+
+        <div class="title-sections">
+            <h2>
+                Como nos llegamos a conocer
+            </h2>
+            <span>
+                El Origen de una Historia de Amor
+            </span>
+        </div>
+
+        <div class="text-section-historia-amor" >
+            <p>
+                No fue en medio del ruido ni de las prisas donde comenzó todo, sino en un instante sencillo y casi imperceptible. Antonio y Rocío coincidieron por casualidad
+                 en una etapa de sus vidas en la que ninguno esperaba grandes cambios. Dos caminos distintos que, sin previo aviso, decidieron cruzarse.<br><br>
+                 Al principio, las conversaciones eran breves y prudentes, cargadas de silencios cómodos y sonrisas tímidas. Con el paso del tiempo, 
+                 esas palabras escasas dieron lugar a confidencias, risas espontáneas y una complicidad que crecía sin hacer ruido. Sin darse cuenta, 
+                 habían encontrado en el otro un refugio inesperado.<br><br>Una historia distinta, sencilla y auténtica. Como las que merecen ser contadas despacio. 💛
+            </p>
+        </div>
+
+    </div>
+
+    <div class="gallery">
+        <a href="./img/icons/fotoejemplo1.webp" data-fancybox="gallery" data-caption="¡Nos amamos!">
+          <img src="./img/icons/fotoejemplo1.webp" alt="Imagen 1" width="530">
+        </a>
+        
+        <a href="./img/icons/fotoejemplo2.jpg" data-fancybox="gallery" data-caption="Una de nuestras fotos favoritas">
+          <img src="./img/icons/fotoejemplo2.jpg" alt="Imagen 2" width="530">
+        </a>
+
+        <a href="./img/icons/fotoejemplo3.jpg" data-fancybox="gallery" data-caption="¡En el momento que me dió el SÍ, QUIERO!">
+            <img src="./img/icons/fotoejemplo3.jpg" alt="Imagen 2" width="530">
+        </a>
+        
+        
+      </div>
+      
+
+    </section>
+
+    
+    <section class="como-llegar" id="como-llegar">
+    
+        <h1>
+            Nos encantaría que fueras testigo de este día tan especial para nosotros...
+        </h1>
+
+        <div class="flex-como-llegar">
+
+            <div class="ceremonia-flex">
+                <div class="img-ceremonia">
+                    <img src="./img/icons/macarenaiglesia.webp" alt="">
+                </div>
+
+                <div class="text-ceremonia">
+                    <h2>
+                       <span>01.</span> CEREMONIA EN IGLESIA
+                    </h2>
+                    <div class="flex-column-icons">
+                    <div class="flex-icon-iglesia">
+                        <div class="icon-iglesia">
+                            <img src="./img/icons/icon-iglesia.svg" alt="icon IGLESIA">
+                        </div>
+                        <div class="text-iglesia">
+                            <a href="https://www.google.com/maps?sca_esv=8246e02b3da205e5&rlz=1C1FKPE_enES1179ES1179&sxsrf=AE3TifNDik5pKSfsghgwPriSIT2Mtqy3vw:1767809168122&fbs=AIIjpHx4nJjfGojPVHhEACUHPiMQht6_BFq6vBIoFFRK7qchKEWEvuc0Hbw31oEI7c8o3y5Az9dJyKxsfx0xXZG1h0pUgSbCYZ7LGbQzQzm8Hq47-dSWIgFD9lAW8PGLclI0wT2r0C666g-DJ8GgwIw1821awmNbgYh0xZmJOIPtC1jULY0Sg-V2GOr5poxIOh5fhY9Ic_wtT3XKMqnFT3hYjgqByNJsCg&biw=1920&bih=919&dpr=1&um=1&ie=UTF-8&fb=1&gl=es&sa=X&geocode=Kb9argjtaRINMfPakLSYuIA-&daddr=Ctra.+de+Sevilla,+Km.+4.5,+41309+La+Rinconada,+Sevilla" target="_blank">
+                                La Macarena (<span>PINCHA AQUÍ PARA LLEGAR 📍</span>)
+                             </a>
+                        </div>
+                    </div>
+                    <div class="flex-icon-iglesia">
+                        <div class="icon-reloj">
+                            <img src="./img/icons/icon-reloj.svg" alt="icon reloj">
+                        </div>
+                        <div class="text-reloj">
+                            10 de Mayo de 2026 a las 10:00h
+                        </div>
+                    </div>
+                    <div class="flex-icon-iglesia">
+                        <div class="icon-camiseta">
+                            <img src="./img/icons/icon-camiseta.svg" alt="icon-camiseta">
+                        </div>
+                        <div class="text-camiseta">
+                            Vestimenta obligatoria: <strong>MEDIA ETIQUETA</strong>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+
+    <div class="ceremonia-flex-2">
+
+        <div class="ceremonia-flex slide-right-banquete">
+            <div class="img-ceremonia">
+                <img src="./img/icons/haciendadoñaelena.jpeg" alt="">
+        </div>
+        <div class="text-ceremonia-2">
+            <h2>
+                <span>02.</span> BANQUETE
+            </h2>
+            <div class="flex-column-icons">
+            <div class="flex-icon-iglesia">
+                <div class="icon-iglesia">
+                    <img src="./img/icons/icon-tenedor.svg" alt="icon tenedor">
+                </div>
+                <div class="text-iglesia">
+                    <a href="https://www.google.com/maps/place/Real+Club+Sevilla+Golf/@37.3518168,-5.9224028,17z/data=!3m1!4b1!4m6!3m5!1s0xd126f980192379b:0xba7aa6cb139ced06!8m2!3d37.3518126!4d-5.9198279!16s%2Fg%2F122dm2sd?entry=ttu&g_ep=EgoyMDI1MDIyNi4xIKXMDSoASAFQAw%3D%3D" target="_blank">
+                        Hacienda Doña Elena (<span>PINCHA AQUÍ PARA LLEGAR 📍</span>)
+                    </a>
+                </div>
+            </div>
+            <div class="flex-icon-iglesia">
+                <div class="icon-reloj">
+                    <img src="./img/icons/icon-reloj.svg" alt="icon reloj">
+                </div>
+                <div class="text-reloj">
+                    10 de Mayo de 2026 a las 14:00h
+                </div>
+            </div>
+            <div class="flex-icon-iglesia">
+                <div class="icon-camiseta">
+                    <img src="./img/icons/icon-camiseta.svg" alt="icon-camiseta">
+                </div>
+                <div class="text-camiseta">
+                    Vestimenta obligatoria: <strong>MEDIA ETIQUETA</strong>
+                </div>
+            </div>
+            </div>
+        </div>
+            </div>
+
+    </div>
+</section>
+
+
+<section class="timeline-scroll" id="weddingtime">
+  <h2 class="timeline-title">Wedding Time</h2>
+
+
+  <div class="swiper">
+    <div class="swiper-wrapper">
+
+ 
+      <div class="swiper-slide timeline-card">
+        <h3>11:15h</h3>
+        <p><strong>AUTOBÚS</strong><br><i class="fas fa-map-marker-alt" style="color:#a39588;"></i>Los Bermejales y Camas</p>
+      </div>
+      
+
+      <div class="swiper-slide timeline-card">
+        <h3>12:00h</h3>
+        <p><strong>¡SÍ, QUIERO!</strong><br><i class="fas fa-map-marker-alt" style="color:#a39588;"></i>Capilla de los Marineros</p>
+      </div>
+
+        <div class="swiper-slide timeline-card">
+            <h3>14:15h</h3>
+            <p><strong>APERITIVOS</strong><br><i class="fas fa-map-marker-alt" style="color:#a39588;"></i>Real Club de Golf Sevilla</p>
+        </div>
+
+ 
+      <div class="swiper-slide timeline-card">
+        <h3>16:00h</h3>
+        <p><strong>ALMUERZO</strong><br><i class="fas fa-map-marker-alt" style="color:#a39588;"></i>Real Club de Golf Sevilla</p>
+      </div>
+
+
+      <div class="swiper-slide timeline-card">
+        <h3>18:00h</h3>
+        <p><strong>FIESTA</strong><br><i class="fas fa-map-marker-alt" style="color:#a39588;"></i>Real Club de Golf Sevilla</p>
+      </div>
+
+
+      <div class="swiper-slide timeline-card">
+        <h3>21:00h</h3>
+        <p><strong>RECENA</strong><br><i class="fas fa-map-marker-alt" style="color:#a39588;"></i>Real Club de Golf Sevilla</p>
+      </div>
+
+            <div class="swiper-slide timeline-card">
+        <h3>00:30h</h3>
+        <p><strong>FIN</strong><br><i class="fas fa-map-marker-alt" style="color:#a39588;"></i>Cada mochuelo a su olivo</p>
+      </div>
+
+    </div>
+    
+    <div class="desliza-text">
+        <p>Desliza a la izquierda para descubrir más<br><b>* Algunos horarios son aproximados *</b></p>
+    </div>
+
+  </div>
+</section>
+
+
+
+    <section class="preguntas-frecuentes" id="preguntas-frecuentes">
+
+        <main class="faq-container">
+            <h1>Por si aún tienes alguna duda...</h1>
+            <h4>Preguntas Frecuentes</h4>
+        
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>¿Cúales son los colores prohibidos por la novia(solo chicas)?</span>
+                    <span class="arrow fa-solid fa-chevron-down"></span>
+        
+                </button>
+                <div class="faq-answer">
+                    Los colores que han decidido <span>prohibir</span> los novios son:  ⚫  ⚪  🔴
+                </div>
+                </div>
+        
+                <div class="faq-item">
+                <button class="faq-question">
+                    <span>¿Cómo puedo confirmar mi asistencia al enlace?</span>
+                    <span class="arrow fa-solid fa-chevron-down"></span>
+        
+                </button>
+                <div class="faq-answer">
+                    Para confirmar tu asistencia al enlace deberá ser antes del 2 de Abril de 2026 en el apartado "Asistencia" de la web o pulsando aquí: <strong><a href="./confirm.html" style="color: black;">Confirmar asistencia</a></strong>                                            
+                </div>
+                </div>
+        
+                <div class="faq-item">
+                <button class="faq-question">
+                    <span>¿Hay algún código de vestimenta (dresscode)?</span>
+                    <span class="arrow fa-solid fa-chevron-down"></span>
+        
+                </button>
+                <div class="faq-answer">
+                    El código de vestimenta para este día tan especial es considerado como <strong>"Media etiqueta"</strong>.
+                </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>No tengo idea de como es ir vestido de media etiqueta</span>
+                        <span class="arrow fa-solid fa-chevron-down"></span>
+            
+                    </button>
+                    <div class="faq-answer">
+                        ¿Tienes dudas de como es una Media etiqueta? Es importante que lo sepas porque es obligatorio ir vestido con este dresscode.<br><br>
+                        <a href="./dresscode.html" style="color: rgb(0, 0, 0); font-weight: 600;">Haz clic aquí</a> y te mostramos unos ejemplos, de hombre y mujer.
+                    </div>
+                </div>
+        
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Eres intolerante y/o alérgico a algún alimento?</span>
+                        <span class="arrow fa-solid fa-chevron-down"></span>
+            
+                    </button>
+                    <div class="faq-answer">
+                        No te preocupes, nos adaptamos a tí, queremos que este día lo disfrutes al igual o más que nosotros<strong> comunícanoslo</strong> a la hora de <strong><a href="./confirm.html" style="color: rgb(2, 2, 2);" >confirmar la asistencia</a></strong>.
+                    </div>
+                    </div>
+        
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>¿Cómo puedo desplazarme a la ceremonia y/o banquete?</span>
+                            <span class="arrow fa-solid fa-chevron-down"></span>
+                
+                        </button>
+                        <div class="faq-answer">
+                            Quedarte sin venir no es una opción, para ello hemos contratado el servicio de desplazamiento de <strong>2 autobuses</strong> tanto para la ceremonia como para el banquete, es completamente gratuito para los invitados
+                            si quieres este servicio unicamente tienes que confirmarnoslo a la hora de confirmar asistencia a nuestro enlace.<br>Si lo prefieres también puedes acudir en <strong>vehículo propio</strong> al banquete ya que hay aparcamiento
+                            disponible para invitados.
+                        </div>
+                        </div>
+
+        
+            </main>
+
+
+    </section>
+
+<section class="contacto" id="contacto-form">
+    
+    <h2 style="text-align: center; font-size: 28px; margin-bottom: 20px;">
+        Contáctanos ahora mismo
+    </h2>
+    
+    <form id="contactoForm" class="formulario-web">
+        
+        <div class="campos-alineados">
+            <div class="campo">
+                <label for="nombre_c">Nombre *</label>
+                <input type="text" id="nombre_c" name="nombre" required>
+            </div>
+            <div class="campo">
+                <label for="apellidos_c">Apellidos *</label>
+                <input type="text" id="apellidos_c" name="apellidos" required>
+            </div>
+        </div>
+        
+        <div class="campos-alineados" style="margin-bottom: 20px;">
+            <div class="campo">
+                <label for="email_c">Correo electrónico *</label>
+                <input type="email" id="email_c" name="email" required>
+            </div>
+            <div class="campo-placeholder"></div> 
+        </div>
+
+        <div class="campo-mensaje">
+            <label for="mensaje_c">Escribe tu mensaje</label>
+            <textarea id="mensaje_c" name="mensaje" rows="5" required></textarea>
+        </div>
+        
+        <button type="submit" id="submit-contacto-btn">Enviar Mensaje</button>
+        
+        <div id="loading-contacto" style="display: none; text-align: center; margin-top: 15px;">
+            <p style="font-weight: 600; color: #5a4e45;">Enviando...</p>
+        </div>
+        
+        <p id="mensaje-confirmacion-contacto" style="display: none; color: green; font-weight: bold; text-align: center; margin-top: 15px;">
+            ¡Mensaje enviado con éxito! Te responderemos pronto.
+        </p>
+        
+        <p id="mensaje-error-contacto" style="display: none; color: red; font-weight: bold; text-align: center; margin-top: 15px;">
+            Hubo un error al enviar el mensaje. Por favor, inténtalo de nuevo.
+        </p>
+    </form>
+</section>
+
+<footer class="footer-web">
+    <div class="flex-footer">
+        <div class="contactanos">
+            <h2>
+                Si no logras contactar con nosotros...
+            </h2>
+            <p style="text-align: center;">
+                Llámanos en cualquier momento
+                <span><strong><br>(+34) 666 66 66 66 🧑🏽 - (+34) 666 66 66 66 👩🏻
+
+                </strong></span>
+            </p>
+            <p style="text-align: center;">
+                Contáctanos por correo electrónico
+                <span><strong><br><a href="mailto:contacto@bodaAntonioyRocío.es" style="color: black;">contacto@bodarocioyantonio.es</a>
+
+                </strong></span>
+            </p>
+                <div class="creador-web-footer">
+                    <p>
+                        2026 ~ Sitio web creado por <strong><a href="http://bodaAntonioyRocío.es/webyboda.com/" target="_blank">WebyBoda.com ©</a></strong>
+                    </p>
+                </div>
+
+        </div>
+        <div class="navbar-footer">
+            <ul class="ul_link_footer">
+                <li class="link_footer">
+                    <a href="#">
+                        INICIO
+                    </a>
+                </li>
+                <li class="link_footer">
+                    <a href="#nosotros">
+                        NOSOTROS
+                    </a>
+                </li>
+                <li class="link_footer">
+                    <a href="#como-llegar">
+                        COMO LLEGAR
+                    </a>
+                </li>
+                <li class="link_footer">
+                    <a href="./confirm.html">
+                        ASISTENCIA
+                    </a>
+                </li>
+                <li class="link_footer">
+                    <a href="#contacto">
+                        CONTACTO
+                    </a>
+                </li>
+
+                <li class="link_footer">
+                    <a href="#preguntas-frecuentes">
+                        PREGUNTAS FRECUENTES
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<!--Scripts externos a la web pero asociados en localhost-->
+<script src="./script/zoom-image.js"></script>
+<script src="./script/music.js"></script>
+<script src="./script/script-contacto.js"></script>
+<script src="./script/faq.js"></script>
+<script src="./script/contador-index.js"></script>
+<script src="./script/scroll-.animation.js"></script>
+<script src="./script/navbar.js"></script>
+<script src="./script/scroll-smooth.js"></script>
+<script src="./script/galeria-index-libreria.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@3.5.0/dist/jquery.fancybox.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+const swiper = new Swiper(".swiper", {
+  slidesPerView: "auto",
+  centeredSlides: true,
+  spaceBetween: 20,
+  grabCursor: true,
+  freeMode: false, 
+  loop: false,     
+  speed: 700,      
+});
+</script>
+
+  
+</body>
+</html>

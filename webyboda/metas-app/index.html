@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Momentum</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="app-header">
+    <button id="logoutBtn" class="logout-btn">Cerrar sesión</button>
+
+    <div class="title-container">
+      <img src="logo.png" alt="Momentum" class="logo" />
+      <h1>Momentum</h1>
+    </div>
+    <button id="themeToggle" class="theme-toggle">🌙</button>
+  </header>
+
+  <!-- Barra superior de vistas -->
+  <div class="view-tabs">
+    <button class="view-tab active" data-view="daily">Diario</button>
+    <button class="view-tab" data-view="weekly">Semana</button>
+    <button class="view-tab" data-view="monthly">Mes</button>
+    <button class="view-tab" data-view="yearly">Año</button>
+  </div>
+
+  <!-- Progreso -->
+  <div class="progress-container">
+    <svg width="120" height="120">
+      <circle cx="60" cy="60" r="48" />
+      <circle
+        id="progressCircle"
+        cx="60"
+        cy="60"
+        r="48"
+        stroke-dasharray="302"
+        stroke-dashoffset="302"
+      />
+    </svg>
+    <span id="progressText">0%</span>
+  </div>
+
+  <!-- Lista de metas -->
+  <ul id="goalList" class="goal-list"></ul>
+
+  <!-- Barra inferior -->
+  <div class="bottom-bar">
+    <button id="openCreate" class="add-main">+</button>
+  </div>
+
+  <!-- Modal crear meta -->
+  <div id="createModal" class="modal hidden">
+    <div class="modal-content">
+      <h3>Nueva meta</h3>
+
+      <input type="text" id="newGoalText" placeholder="Título de la meta" />
+
+      <select id="newGoalType">
+        <option value="daily" selected>Diaria</option>
+        <option value="weekly">Semanal</option>
+        <option value="monthly">Mensual</option>
+        <option value="yearly">Anual</option>
+      </select>
+
+      <input
+        type="number"
+        id="newGoalTarget"
+        placeholder="Objetivo (ej: 5)"
+        min="1"
+      />
+
+      <div class="modal-actions">
+        <button id="cancelCreate">Cancelar</button>
+        <button id="confirmCreate">Crear</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="motivationToast" class="toast hidden"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
